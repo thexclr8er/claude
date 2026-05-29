@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Tailwind v4 — CSS-first config. Design tokens live here; no tailwind.config.js. */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* World palette — parchment + frontier dusk */
+  --color-ink: #0d1117;
+  --color-parchment: #f5ecd7;
+
+  --color-frontier-50: #f3f6fb;
+  --color-frontier-100: #e3ebf6;
+  --color-frontier-200: #c2d3ea;
+  --color-frontier-300: #91b0d8;
+  --color-frontier-400: #5d86c0;
+  --color-frontier-500: #3a64a6;
+  --color-frontier-600: #2c4d86;
+  --color-frontier-700: #243f6d;
+  --color-frontier-800: #1e3357;
+  --color-frontier-900: #16243d;
+  --color-frontier-950: #0d1626;
+
+  --color-ember-400: #f4a352;
+  --color-ember-500: #e8852b;
+  --color-ember-600: #cf6a16;
+
+  --color-moss-400: #6fcf97;
+  --color-moss-500: #3aa56b;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 800px at 15% -10%, rgba(58, 100, 166, 0.35), transparent 60%),
+    radial-gradient(1000px 700px at 110% 10%, rgba(232, 133, 43, 0.18), transparent 55%),
+    linear-gradient(180deg, #0d1626 0%, #0b1220 100%);
+  color: var(--color-frontier-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thin, themed scrollbars so long mission lists stay tidy. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(145, 176, 216, 0.4) transparent;
+}
